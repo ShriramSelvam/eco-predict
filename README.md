@@ -1,7 +1,7 @@
 # Eco-Predict
 
 Code and raw results for the paper *Eco-Predict: A Fairness-Aware Advisory Framework for Informal Street Vendors,
-Benchmarked on Simulated and Real Footfall Data* (authors and venue to be added after review).
+Benchmarked on Simulated and Real Footfall Data*.
 
 Everything in the paper's tables and figures can be regenerated from this repository. Results are stored per run in `res/`
 (simulation) and `realdata/res/` (Melbourne pedestrian counts), including test-set predictions.
@@ -49,9 +49,3 @@ scaled by the 99th training percentile. Split: train to 2016-06-29, validation 2
 `peak_select.py`, `congest.py` and `fig1.py`/`figs.py` are exploratory or figure helpers; the paper's results come from the scripts above.
 `SUPPLEMENT_robustness.md` holds the robustness table that is not in the paper body.
 
-## Approximate run time (one CPU core)
-Simulation about 30 minutes in total (the Transformer is the slowest); real data about 15 minutes.
-
-## Notes
-Parts of this code were written with AI assistance (Claude, Anthropic); see the paper's Acknowledgment.
-Licence: MIT (see `LICENSE`). To cite: see the paper (reference to be added).
