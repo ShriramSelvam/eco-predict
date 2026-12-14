@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# real-data downloads are fetched by the scripts, not stored in the repository
+realdata/ped.rda
+realdata/hourly.npz
